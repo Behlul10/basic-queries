@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$PROJECT_DIR$/01_products.sql" value="d101e282-0bbb-4317-9c63-09b333103163" />
+    <file url="file://$PROJECT_DIR$/02_product_list.sql" value="d101e282-0bbb-4317-9c63-09b333103163" />
+    <file url="file://$PROJECT_DIR$/03_sorted.sql" value="d101e282-0bbb-4317-9c63-09b333103163" />
+    <file url="file://$PROJECT_DIR$/06_order_by.sql" value="d101e282-0bbb-4317-9c63-09b333103163" />
+    <file url="file://$PROJECT_DIR$/07_backorder.sql" value="d101e282-0bbb-4317-9c63-09b333103163" />
+    <file url="file://$PROJECT_DIR$/08_types.sql" value="d101e282-0bbb-4317-9c63-09b333103163" />
+    <file url="file://$PROJECT_DIR$/09_categories.sql" value="d101e282-0bbb-4317-9c63-09b333103163" />
+    <file url="file://$PROJECT_DIR$/10_seafood.sql" value="d101e282-0bbb-4317-9c63-09b333103163" />
+    <file url="file://$PROJECT_DIR$/11_employees.sql" value="d101e282-0bbb-4317-9c63-09b333103163" />
+    <file url="file://$PROJECT_DIR$/12_managers.sql" value="d101e282-0bbb-4317-9c63-09b333103163" />
+  </component>
+</project>
